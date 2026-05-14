@@ -3,3 +3,4 @@ Add example
 Small improvement
 Revisit later
 Keep simple
+Consider edge cases
