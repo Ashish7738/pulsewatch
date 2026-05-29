@@ -4,3 +4,4 @@ Minor polish
 Testing needed
 Cross-reference
 Refactor candidate
+Small improvement
