@@ -6,3 +6,4 @@ Cross-reference
 Refactor candidate
 Small improvement
 Try alternative approach
+Idea: caching layer
