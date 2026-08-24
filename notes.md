@@ -7,3 +7,4 @@ Refactor candidate
 Small improvement
 Try alternative approach
 Idea: caching layer
+Check documentation
