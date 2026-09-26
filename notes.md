@@ -9,3 +9,4 @@ Try alternative approach
 Idea: caching layer
 Check documentation
 Potential optimization
+Revisit later
