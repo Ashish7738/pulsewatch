@@ -1,4 +1,0 @@
-Recheck assumptions
-Testing needed
-Potential optimization
-Potential optimization
